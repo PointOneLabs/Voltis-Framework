@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Detects circular references during dependency graph resolution.
 export class CircularDependencyDetector
 {
     private readonly activeResolutionStack: string[];

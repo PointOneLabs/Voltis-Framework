@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Concrete kernel handling HTTP request lifecycle from socket to response.
 import type { ServiceContainer } from "@voltis/modules/Container/ServiceContainer";
 import type { RequestScopedInstanceStore } from "@voltis/modules/Container/Lifetime/RequestScopedInstanceStore";
 import { Context } from "@voltis/modules/Http/Context";

@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Per-request context bundling request, response, and resolved services.
 import { HttpRequest } from "@voltis/modules/Http/HttpRequest";
 import { HttpResponse } from "@voltis/modules/Http/HttpResponse";
 

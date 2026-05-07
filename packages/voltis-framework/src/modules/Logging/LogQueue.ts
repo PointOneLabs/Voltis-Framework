@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// FIFO queue buffering log entries before flush to channel destinations.
 import type { LogRecord } from "@voltis/modules/Logging/LogRecord";
 
 export type LogQueueOptions = {

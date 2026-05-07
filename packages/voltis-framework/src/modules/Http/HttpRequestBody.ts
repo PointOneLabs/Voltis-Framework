@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Lazily-parsed request body supporting JSON, form, and raw access.
 import { ContentTypeHeader } from "@voltis/modules/Http/Headers/ContentTypeHeader";
 
 interface RequestWithBytes extends Request

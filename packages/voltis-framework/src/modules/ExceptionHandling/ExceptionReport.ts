@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Structured report returned by exception handlers for logging and rendering.
 /**
  * Channel-agnostic value object describing what (if anything) should be
  * logged when an exception passes through an exception handler. Returned by

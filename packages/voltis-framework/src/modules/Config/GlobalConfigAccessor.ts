@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Module-level accessor returning the active config repository.
 import type { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 
 /**

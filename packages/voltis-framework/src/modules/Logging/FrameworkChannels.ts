@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Predefined channel names used by framework-internal logging calls.
 /**
  * Channel names reserved for the framework itself.
  *

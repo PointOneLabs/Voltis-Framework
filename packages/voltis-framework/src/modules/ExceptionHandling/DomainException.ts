@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Base class for business-rule violations raised inside the Domain layer.
 /**
  * Channel-agnostic base class for **domain exceptions** — exceptions that
  * signal a business rule violation inside the Domain layer.

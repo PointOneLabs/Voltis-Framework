@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Channel-agnostic abstract base for exception handlers.
 import { ExceptionReport } from "@voltis/modules/ExceptionHandling/ExceptionReport";
 
 /**

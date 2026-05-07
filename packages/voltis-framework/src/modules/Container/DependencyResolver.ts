@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Walks the dependency graph to resolve typed services from registered providers.
 import { isAbsolute as isAbsolutePath, relative as relativePath, resolve as resolvePath } from "node:path";
 import type { BindingRegistry } from "@voltis/modules/Container/BindingRegistry";
 import { CircularDependencyDetector } from "@voltis/modules/Container/CircularDependencyDetector";

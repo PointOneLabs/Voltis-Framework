@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Thrown when configuration is mutated outside the boot phase.
 export class ConfigSetError extends Error
 {
     public readonly key: string;

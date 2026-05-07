@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Module-level accessor returning the booted application instance.
 import type { Application } from "@voltis/modules/System/Application";
 
 let boundApplication: Application | null = null;

@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Cross-channel kernel base used by HttpKernel, JobKernel, and CliKernel.
 import { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 import { DependencyMapCompiler } from "@voltis/modules/Container/MapCompilation/DependencyMapCompiler";
 import type { CompiledDependencyMapArtefacts } from "@voltis/modules/Container/MapCompilation/DependencyMapCompiler";

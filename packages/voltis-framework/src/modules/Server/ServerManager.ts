@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Manages HTTP server lifecycle including graceful shutdown.
 import type { ServiceContainer } from "@voltis/modules/Container/ServiceContainer";
 import { HttpServer } from "@voltis/modules/Server/HttpServer";
 import { CorsRequestProcessor } from "@voltis/modules/Http/Cors/CorsRequestProcessor";

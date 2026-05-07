@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Minification-safe helper returning a class's display name with fallbacks.
 /**
  * Read a human-readable name from a constructor for use in diagnostic
  * messages (error text, log entries).

@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Public base class userland JobKernel extends to declare job-related exception handlers.
 import type { Application } from "@voltis/modules/System/Application";
 import { KernelDefinition } from "@voltis/modules/System/KernelDefinition";
 

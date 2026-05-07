@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Base class for framework-owned module registrars.
 import type { ServiceContainer } from "@voltis/modules/Container/ServiceContainer";
 
 /**

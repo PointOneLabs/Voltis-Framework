@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Registry of framework-owned service factories with explicit type names.
 import type { Lifetime } from "@voltis/modules/Container/Types/Lifetime";
 import type { ServiceFactory } from "@voltis/modules/Container/Types/ServiceFactory";
 

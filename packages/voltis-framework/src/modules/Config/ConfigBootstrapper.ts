@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Initialises the configuration tree during framework boot.
 import { ConfigLoader } from "@voltis/modules/Config/ConfigLoader";
 import { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 import { EnvSchemaLoader } from "@voltis/modules/Config/Env/EnvSchemaLoader";

@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Reads and merges config files plus env contributions during boot.
 import { basename, join as joinPath } from "node:path";
 import type { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 

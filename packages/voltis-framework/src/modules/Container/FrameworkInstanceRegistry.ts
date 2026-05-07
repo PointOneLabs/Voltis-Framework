@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Registry of pre-built framework singleton instances.
 import type { ServiceConstructor } from "@voltis/modules/Container/Types/ServiceConstructor";
 
 /**

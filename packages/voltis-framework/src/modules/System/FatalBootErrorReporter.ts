@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Formats fatal boot errors for terminal output during startup failure.
 /**
  * Reports fatal errors that occur during application boot or run with a clear,
  * developer-friendly banner, then terminates the process.

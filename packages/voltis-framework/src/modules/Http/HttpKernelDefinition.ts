@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Public base class userland HttpKernel extends to declare middleware and handlers.
 import type { Application } from "@voltis/modules/System/Application";
 import { KernelDefinition } from "@voltis/modules/System/KernelDefinition";
 import type { ExceptionHandlerMapping } from "@voltis/modules/Http/ExceptionHandling/ExceptionHandlerMapping";

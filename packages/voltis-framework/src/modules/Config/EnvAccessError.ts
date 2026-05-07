@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Thrown when env() is read outside the config-loading phase.
 export class EnvAccessError extends Error
 {
     public readonly variableName: string;

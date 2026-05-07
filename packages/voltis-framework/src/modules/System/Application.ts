@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Top-level application object orchestrating framework boot and shutdown.
 import { ConfigBootstrapper } from "@voltis/modules/Config/ConfigBootstrapper";
 import { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 import { ApplicationEnvironment } from "@voltis/modules/Config/Types/ApplicationEnvironment";

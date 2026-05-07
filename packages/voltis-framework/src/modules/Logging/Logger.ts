@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Public logger facade dispatching entries to configured channels.
 import { ChannelLogger } from "@voltis/modules/Logging/ChannelLogger";
 import type { LoggerContract } from "@voltis/modules/Logging/Contracts/LoggerContract";
 import type { ProcessorContract } from "@voltis/modules/Logging/Contracts/ProcessorContract";

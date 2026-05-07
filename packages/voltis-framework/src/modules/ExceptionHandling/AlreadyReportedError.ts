@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Marker exception used to short-circuit duplicate exception reporting.
 /**
  * Channel-agnostic internal marker used by exception-handling layers to
  * signal that an upstream layer has already written a log entry for the

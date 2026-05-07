@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Prototype-chain-aware index resolving the closest registered exception handler.
 import type { ExceptionConstructor } from "@voltis/modules/ExceptionHandling/Types/ExceptionConstructor";
 import { DuplicateExceptionMappingError } from "@voltis/modules/ExceptionHandling/DuplicateExceptionMappingError";
 import { readConstructorName } from "@voltis/modules/ExceptionHandling/readConstructorName";

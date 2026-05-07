@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Common base for channel kernel implementations (HTTP, Job, CLI).
 import type { Application } from "@voltis/modules/System/Application";
 
 /**

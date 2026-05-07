@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Routes incoming CLI invocations to registered command handlers.
 import { BuildCommand } from "@voltis/modules/Cli/Commands/BuildCommand";
 import { CompileCommand } from "@voltis/modules/Cli/Commands/CompileCommand";
 

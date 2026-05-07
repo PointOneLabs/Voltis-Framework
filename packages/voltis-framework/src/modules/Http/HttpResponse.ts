@@ -1,4 +1,4 @@
-// (test edit — PR review orchestration smoke test, safe to revert)
+// Immutable HTTP response builder used by controllers and middleware.
 import { HttpStatus } from "@voltis/modules/Http/Enums/HttpStatus";
 
 export class HttpResponse
