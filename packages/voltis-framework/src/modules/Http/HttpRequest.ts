@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { HttpMethod, isHttpMethod } from "@voltis/modules/Http/Enums/HttpMethod";
 import { HttpRequestBody } from "@voltis/modules/Http/HttpRequestBody";
 import {

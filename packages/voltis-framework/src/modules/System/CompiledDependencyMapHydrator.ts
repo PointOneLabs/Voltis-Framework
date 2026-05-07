@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { ClassMetadataSerialiser } from "@voltis/modules/Container/Cache/ClassMetadataSerialiser";
 import { DependencyMapBuilder } from "@voltis/modules/Container/MapCompilation/DependencyMapBuilder";
 import { ClassNameIndexBuilder } from "@voltis/modules/Container/MapCompilation/ClassNameIndexBuilder";

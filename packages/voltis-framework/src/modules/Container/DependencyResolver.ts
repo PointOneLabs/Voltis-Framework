@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { isAbsolute as isAbsolutePath, relative as relativePath, resolve as resolvePath } from "node:path";
 import type { BindingRegistry } from "@voltis/modules/Container/BindingRegistry";
 import { CircularDependencyDetector } from "@voltis/modules/Container/CircularDependencyDetector";

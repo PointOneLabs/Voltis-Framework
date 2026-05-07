@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Channel names reserved for the framework itself.
  *

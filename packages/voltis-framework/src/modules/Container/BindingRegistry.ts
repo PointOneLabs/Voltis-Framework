@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import type { Binding } from "@voltis/modules/Container/Types/Binding";
 import type { ServiceConstructor } from "@voltis/modules/Container/Types/ServiceConstructor";
 import type { ServiceToken } from "@voltis/modules/Container/Types/ServiceToken";

@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 export class ConfigSetError extends Error
 {
     public readonly key: string;

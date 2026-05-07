@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 import { DependencyMapCompiler } from "@voltis/modules/Container/MapCompilation/DependencyMapCompiler";
 import type { CompiledDependencyMapArtefacts } from "@voltis/modules/Container/MapCompilation/DependencyMapCompiler";

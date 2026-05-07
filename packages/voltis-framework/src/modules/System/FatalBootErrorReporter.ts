@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Reports fatal errors that occur during application boot or run with a clear,
  * developer-friendly banner, then terminates the process.

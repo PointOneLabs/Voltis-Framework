@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { ConfigLoader } from "@voltis/modules/Config/ConfigLoader";
 import { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 import { EnvSchemaLoader } from "@voltis/modules/Config/Env/EnvSchemaLoader";

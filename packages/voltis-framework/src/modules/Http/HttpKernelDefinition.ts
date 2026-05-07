@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import type { Application } from "@voltis/modules/System/Application";
 import { KernelDefinition } from "@voltis/modules/System/KernelDefinition";
 import type { ExceptionHandlerMapping } from "@voltis/modules/Http/ExceptionHandling/ExceptionHandlerMapping";

@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 export class EnvAccessError extends Error
 {
     public readonly variableName: string;

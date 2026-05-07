@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { HttpStatus } from "@voltis/modules/Http/Enums/HttpStatus";
 
 export class HttpResponse

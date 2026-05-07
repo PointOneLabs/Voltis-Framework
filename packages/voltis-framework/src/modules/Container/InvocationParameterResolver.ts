@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import type { DependencyResolver } from "@voltis/modules/Container/DependencyResolver";
 import type { RequestScopedInstanceStore } from "@voltis/modules/Container/Lifetime/RequestScopedInstanceStore";
 import type { ClassMetadata } from "@voltis/modules/Container/Types/ClassMetadata";

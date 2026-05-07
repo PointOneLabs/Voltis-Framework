@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import type { FrameworkFactoryEntry } from "@voltis/modules/Container/FrameworkFactoryRegistry";
 import { FrameworkFactoryRegistry } from "@voltis/modules/Container/FrameworkFactoryRegistry";
 import type { Lifetime } from "@voltis/modules/Container/Types/Lifetime";

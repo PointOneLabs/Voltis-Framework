@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Channel-agnostic internal marker used by exception-handling layers to
  * signal that an upstream layer has already written a log entry for the

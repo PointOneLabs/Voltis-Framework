@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { BindingRegistry } from "@voltis/modules/Container/BindingRegistry";
 import type { CircularDependencyDetector } from "@voltis/modules/Container/CircularDependencyDetector";
 import { DependencyResolver } from "@voltis/modules/Container/DependencyResolver";

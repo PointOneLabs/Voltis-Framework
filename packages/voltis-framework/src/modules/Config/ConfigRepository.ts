@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { ConfigKeyMissingError } from "@voltis/modules/Config/ConfigKeyMissingError";
 import { ConfigNamespaceCollisionError } from "@voltis/modules/Config/ConfigNamespaceCollisionError";
 import { ConfigSetError } from "@voltis/modules/Config/ConfigSetError";

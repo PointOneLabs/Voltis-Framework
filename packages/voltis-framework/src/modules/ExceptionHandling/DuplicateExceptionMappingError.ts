@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Thrown by `ExceptionHandlerIndex` when the same exception class is
  * registered to more than one handler in the same mapping array. Each

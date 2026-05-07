@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Read a human-readable name from a constructor for use in diagnostic
  * messages (error text, log entries).

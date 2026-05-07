@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 /**
  * Channel-agnostic base class for **application exceptions** — exceptions
  * that signal a coordination or orchestration failure inside the

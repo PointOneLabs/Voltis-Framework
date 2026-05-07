@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import type { ServiceContainer } from "@voltis/modules/Container/ServiceContainer";
 import { HttpKernel } from "@voltis/modules/Http/HttpKernel";
 import { CorsRequestProcessor } from "@voltis/modules/Http/Cors/CorsRequestProcessor";

@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { BuildCommand } from "@voltis/modules/Cli/Commands/BuildCommand";
 import { CompileCommand } from "@voltis/modules/Cli/Commands/CompileCommand";
 

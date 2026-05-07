@@ -1,3 +1,4 @@
+// (test edit — PR review orchestration smoke test, safe to revert)
 import { basename, join as joinPath } from "node:path";
 import type { ConfigRepository } from "@voltis/modules/Config/ConfigRepository";
 
