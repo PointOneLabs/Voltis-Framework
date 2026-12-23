@@ -165,10 +165,10 @@ export class StreamControllerDefinition extends Controller
     }
 
     /**
-     * A simulated LLM token stream — the hi-jenny shape. The loop watches
-     * `stream.signal` (the same instance as `context.request.signal`), so
-     * closing the tab or aborting the fetch stops the "upstream" work
-     * immediately instead of paying for tokens nobody will see.
+     * A simulated LLM token stream. The loop watches `stream.signal` (the
+     * same instance as `context.request.signal`), so closing the tab or
+     * aborting the fetch stops the "upstream" work immediately instead of
+     * paying for tokens nobody will see.
      */
     public async chat(context: Context): Promise<HttpResponse>
     {
